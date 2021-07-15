@@ -5,3 +5,7 @@
 ** ''spring-boot-starter-data-jpa''
 ** ''spring-boot-starter-quartz''
 ** ''spring-boot-starter-artemis''
+** ''spring-boot-devtools''
+** ''mysql-connector-java''
+** ''lombok''
+** ''commons-lang3''
