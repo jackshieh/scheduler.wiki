@@ -1,0 +1,7 @@
+== Payment Scheduler Wiki ==
+=== Dependencies ===
+* ''spring-boot-starter-parent''
+** ''spring-boot-starter-web''
+** ''spring-boot-starter-data-jpa''
+** ''spring-boot-starter-quartz''
+** ''spring-boot-starter-artemis''
